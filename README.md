@@ -1,5 +1,7 @@
 # hawk-net-relay-node
 
+> **Moved.** This project now lives in [`FRC2713/hawk-net/firmware/esp32`](https://github.com/FRC2713/hawk-net/tree/main/firmware/esp32), with its full history. This repo is archived; open issues and pull requests in [hawk-net](https://github.com/FRC2713/hawk-net).
+
 Battery-powered ESP32-S3 BLE Relay Peer for [FRC2713/hawk-net](https://github.com/FRC2713/hawk-net) v1 (`v1.0.0-alpha.1`).
 
 It joins the shared FRC venue BLE Mesh as a pure Relay Peer (zero subscribed Channels), holds opaque encrypted scouting Records in PSRAM, and advertises `BACKBONE` / `PREFERRED` Relay Willingness so nearby Android tablets steer foreign traffic through its external 2.4 GHz antenna. Wi-Fi is compiled out in firmware for FRC venue compliance.
